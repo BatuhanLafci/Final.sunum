@@ -1,0 +1,206 @@
+{
+  "main": {
+    "id": "a0f9da7ece473e10",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d2d1019f843dfab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ad8bbeafa648579",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Yazılım Kurulum Final/P1-Giris/ReadME..md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ReadME."
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "798c8bb9e22740c6",
+    "type": "split",
+    "children": [
+      {
+        "id": "91af145f417702d0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0285aeb4a7e367ea",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "693bd4dcedbe7cec",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "83705c3bb68c80f7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8684446dfd198de4",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ff8b2c37ee603cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "66d8f205d2f6024d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Yazılım Kurulum Final/P1-Giris/ReadME..md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "36bc65739d8c512c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Yazılım Kurulum Final/P1-Giris/ReadME..md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c0d658e78cd0346b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "663dd89d748d80f2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7a286c9e19200b42",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Yazılım Kurulum Final/P1-Giris/ReadME..md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6ad8bbeafa648579",
+  "lastOpenFiles": [
+    "Yazılım Kurulum Final/P2-Kurulum/N1-Yedekleme.md",
+    "Yazılım Kurulum Final/P2-Kurulum/N2-Dagıtım Secimi.md",
+    "Yazılım Kurulum Final/P2-Kurulum/N3- İso indirme ve Kontrol Etme.md",
+    "Yazılım Kurulum Final/P2-Kurulum/N4-ISO'yu Bellege Yazdırma.md",
+    "Yazılım Kurulum Final/P2-Kurulum/N5-Bilgisayarı Usb'den Başlatma.md",
+    "Yazılım Kurulum Final/P3-Kodlar/N2-Kodlar ve Anlamları.md",
+    "Yazılım Kurulum Final/P3-Kodlar/N1-Tanıtım.md",
+    "Yazılım Kurulum Final/P2-Kurulum/N6-Dağıtım Deneme.md",
+    "Yazılım Kurulum Final/P2-Kurulum/N7-Dagıtımı Kurma.md",
+    "Yazılım Kurulum Final/P2-Kurulum/N8-Yazılım indirme.md",
+    "Yazılım Kurulum Final/P2-Kurulum/N9-sistemde-olabilecek-hatalar.md",
+    "Yazılım Kurulum Final/P1-Giris/ReadME..md"
+  ]
+}
