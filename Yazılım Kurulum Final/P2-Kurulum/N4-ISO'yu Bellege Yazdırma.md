@@ -2,7 +2,7 @@
 
 Şimdi ise ISO versiyon kontrol de yapıldıysa sıra belleğe yazdırma kısmına geldi şimdi adımlara teker teker bakalım.
 
-**1-Ventoy programını indirin ve kurun
+**1-[Ventoy](https://www.ventoy.net/en/index.html) programını indirin ve kurun
 
 **2-Aygıt sekmesinden usb belleği seçin. Anakartınız UEFI destekliyorsa bölüm yapısı bölümünden GPT seçeneğini seçin. (Eğer bilmiyorsanız internete anakart modeliniz+uefi yazın ve öğrenin.). Eğer desteklemiyorsa default(varsayılan) olan MBR değerinden devam edin.
 

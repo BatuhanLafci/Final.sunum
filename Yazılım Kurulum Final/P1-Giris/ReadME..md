@@ -1,5 +1,5 @@
 
-## Bu Çalışmada Neler Bizi Bekliyor.
+## Bu Çalışmada Neler Bizi Bekliyor
 
 **1-*Final projesi için olan bu çalışma Linux işletim sisteminin kurulumundan kullanımına kadar olan her türlü konuyu ve kodu içermektedir.
 
