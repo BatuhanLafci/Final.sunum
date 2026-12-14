@@ -7,4 +7,4 @@
 
 **2-Önünüze çıkan seçeneklerde yanlış yapma ihtimaliniz zaten yok devam et tuşuna sürekli basıp kurulum işlemini tamamlıyoruz.
 
-**3-Kurulum yapıldıktan sonra işlemler stabil olsun ve her şey yerine otursun diye bilgisayarı yedine başlatııyoruz.
+**3-Kurulum yapıldıktan sonra işlemler stabil olsun ve her şey yerine otursun diye bilgisayarı yeniden başlatııyoruz.

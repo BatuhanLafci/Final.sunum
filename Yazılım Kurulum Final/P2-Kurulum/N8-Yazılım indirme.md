@@ -1,7 +1,7 @@
 
 ## Yazılım İndirme
 
-Linux işetlim sistemini başarılı şekilde kurduk ve yeniden başlattık şimdi belirlediğiniz şifre ile de giriş yaptıktan sonra Yazılım Yöneticisinden gerekli gördüğümüz uygulamaları indirelim.
+Linux işletim sistemini başarılı şekilde kurduk ve yeniden başlattık şimdi belirlediğiniz şifre ile de giriş yaptıktan sonra Yazılım Yöneticisinden gerekli gördüğümüz uygulamaları indirelim.
 
 Burada önemli olan durum tarayıcı kullanmaya gerek olmamamız, uygulamaları buradan yükleyebiliriz ve kullanabiliriz.
 

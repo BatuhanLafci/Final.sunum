@@ -9,7 +9,7 @@
 
 ## İso İndirme ve Kontrol Etme
 
-1- Eğer İSO indirildiğinde versiyonla bir sorun olursa [[N3- İso indirme ve Kontrol Etme]] adımlarını izleyerek sorunu çözebilirsiniz
+1- Eğer İSO indirildiğinde versiyonla bir sorun olursa [[N3- İso indirme ve Kontrol Etme]] adımlarını izleyerek sorunu çözebilirsiniz.
 
 2- Bu yöntem mac işletim sistemde iseniz işe yaramaz bunun için [[N3- İso indirme ve Kontrol Etme]] kısmındaki nota bakabilirsiniz.
 
